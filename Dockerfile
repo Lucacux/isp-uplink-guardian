@@ -4,7 +4,7 @@
 # por la comunidad varias semanas), fijada por tag + digest para builds reproducibles.
 # El tag DEBE coincidir con playwright== en requirements.txt: lo valida
 # tests/test_playwright_pin.py en CI. Procedimiento de upgrade en el README.
-FROM mcr.microsoft.com/playwright/python:v1.64.1-noble@sha256:330d401ae23c905896a0c26c66c36fc971b621519e7b11b435a8328d7bf6e031
+FROM mcr.microsoft.com/playwright/python:v1.65.3-noble@sha256:480ed4660a817474a498c4d4f8cd58871a6d4354e57aa048d8ed53c3f2cc17f6
 
 WORKDIR /app
 ENV PYTHONUNBUFFERED=1 \
